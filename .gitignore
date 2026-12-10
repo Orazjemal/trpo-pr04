@@ -1,0 +1,7 @@
+node_modules/
+dist/
+var/
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
